@@ -99,10 +99,11 @@ for _ in range(3):
     if recognized is not None and correct in recognized.lower():
         score += 1
         print(f"✅ ВЕРНО! '{correct}' ⭐")
+        time.sleep(1.5)
     else:
         mistakes += 1
         print(f"❌ Мимо! Правильный ответ: '{correct}'")
-
+        time.sleep(1.5)
 print("\n=====================")
 if score > 0:
     print(f"🏆🏆🏆 ПОБЕДА! Угадано {score} из 3! (Ошибок: {mistakes}) Вы молодец, но есть куда стремиться!🏆🏆🏆")
